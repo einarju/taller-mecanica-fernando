@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Taller Mecànic Fernando – El teu taller de confiança a Granollers des de 2009. Mecànica general, diagnosis electrònica, ITV, frenos, aire acondicionado i molt més." />
-  <meta name="keywords" content="taller mecànic Granollers, mecànica general, ITV, frenos, aire acondicionado, diagnosis electrònica, taller Fernando" />
+  <meta name="description" content="Taller Mecànic Fernando – El teu taller de confiança a Granollers des de 2009. Mecànica general, diagnosi electrònica, ITV, frens, aire condicionat i molt més." />
+  <meta name="keywords" content="taller mecànic Granollers, mecànica general, ITV, frens, aire condicionat, diagnosi electrònica, taller Fernando" />
   <meta property="og:title" content="Taller Mecànic Fernando | Granollers" />
   <meta property="og:description" content="El teu taller de confiança a Granollers des de 2009. Pressupost sense compromís." />
   <meta property="og:type" content="website" />
@@ -19,6 +19,13 @@
 </head>
 <body>
 
+  <!-- ===== LANG BAR ===== -->
+  <div class="lang-bar">
+    <button class="lang-btn active" data-lang="ca">Català</button>
+    <span class="lang-sep">|</span>
+    <button class="lang-btn" data-lang="es">Castellà</button>
+  </div>
+
   <!-- ===== NAVBAR ===== -->
   <nav class="navbar" id="navbar">
     <div class="nav-container">
@@ -29,10 +36,10 @@
 
       <!-- Desktop Links -->
       <ul class="nav-links" id="navLinks">
-        <li><a href="#nosotros">Nosaltres</a></li>
-        <li><a href="#servicios">Serveis</a></li>
-        <li><a href="#proceso">Com Treballem</a></li>
-        <li><a href="#contacto">Contacte</a></li>
+        <li><a href="#nosotros" data-i18n="nav_about">Nosaltres</a></li>
+        <li><a href="#servicios" data-i18n="nav_services">Serveis</a></li>
+        <li><a href="#proceso" data-i18n="nav_process">Com Treballem</a></li>
+        <li><a href="#contacto" data-i18n="nav_contact">Contacte</a></li>
         <li><a href="tel:938702585" class="nav-cta">938 702 585</a></li>
       </ul>
 
@@ -52,10 +59,10 @@
   <div class="nav-panel" id="navPanel" aria-hidden="true">
     <button class="panel-close" id="panelClose" aria-label="Tancar menú">✕</button>
     <ul>
-      <li><a href="#nosotros" class="panel-link">Nosaltres</a></li>
-      <li><a href="#servicios" class="panel-link">Serveis</a></li>
-      <li><a href="#proceso" class="panel-link">Com Treballem</a></li>
-      <li><a href="#contacto" class="panel-link">Contacte</a></li>
+      <li><a href="#nosotros" class="panel-link" data-i18n="nav_about">Nosaltres</a></li>
+      <li><a href="#servicios" class="panel-link" data-i18n="nav_services">Serveis</a></li>
+      <li><a href="#proceso" class="panel-link" data-i18n="nav_process">Com Treballem</a></li>
+      <li><a href="#contacto" class="panel-link" data-i18n="nav_contact">Contacte</a></li>
       <li><a href="tel:938702585" class="panel-link panel-phone">📞 938 702 585</a></li>
     </ul>
   </div>
@@ -65,10 +72,10 @@
     <div class="hero-bg"></div>
     <div class="hero-content">
       <p class="hero-eyebrow">Granollers · Des de 2009</p>
-      <h1 class="hero-title">El Teu Taller de<br /><span class="accent">Confiança</span></h1>
-      <p class="hero-subtitle">Mecànica general, diagnosis electrònica, ITV i molt més.<br />Pressupost sense compromís. Tracte proper i honest.</p>
+      <h1 class="hero-title" data-i18n="hero_title">El Teu Taller de Confiança des de 2009</h1>
+      <p class="hero-subtitle" data-i18n="hero_sub">Mecànica, diagnosi, ITV i molt més al cor de Granollers</p>
       <div class="hero-actions">
-        <a href="#contacto" class="btn btn-primary">Demanar Cita</a>
+        <a href="#contacto" class="btn btn-primary" data-i18n="hero_cta1">Demanar Cita</a>
         <a href="tel:938702585" class="btn btn-outline">
           <span class="phone-icon">📞</span> 938 702 585
         </a>
@@ -89,11 +96,10 @@
     <div class="container">
       <div class="nosotros-grid">
         <div class="nosotros-text">
-          <p class="section-eyebrow">Qui Som</p>
-          <h2 class="section-title">El Taller que Cuida el Teu Vehicle</h2>
-          <p class="lead">Des de <strong>2009</strong>, el Taller Mecànic Fernando és el referent de confiança per als conductors de Granollers i el Vallès Oriental.</p>
-          <p>Amb anys d'experiència al sector de l'automoció, oferim un servei honest, transparent i de qualitat. Cada vehicle que entra al nostre taller és tractat amb la mateixa cura que si fos el nostre propi.</p>
-          <p>Estem ubicats al cor de <strong>Granollers</strong>, a prop de tothom. Treballem amb totes les marques i models, des de turismes fins a furgonetes, amb la tecnologia més moderna per oferir el millor diagnòstic.</p>
+          <p class="section-eyebrow" data-i18n="about_label">Qui Som</p>
+          <h2 class="section-title" data-i18n="about_title">Taller Mecànic Fernando</h2>
+          <p class="lead" data-i18n="about_p1">Des de 2009 servim els conductors de Granollers i el Vallès Oriental amb honradesa, professionalitat i preus justos.</p>
+          <p data-i18n="about_p2">Som especialistes en diagnosi electrònica, mecànica general, frens, suspensió i tot el que el teu vehicle necessita.</p>
           <div class="stats-row">
             <div class="stat">
               <span class="stat-num">2009</span>
@@ -133,58 +139,58 @@
   <!-- ===== SERVICIOS ===== -->
   <section class="section servicios dark-section" id="servicios">
     <div class="container">
-      <p class="section-eyebrow center">El Que Fem</p>
-      <h2 class="section-title center">Serveis Professionals</h2>
+      <p class="section-eyebrow center" data-i18n="services_label">El Que Fem</p>
+      <h2 class="section-title center" data-i18n="services_title">Els Nostres Serveis</h2>
       <p class="section-desc center">Tot el que necessita el teu vehicle, en un sol lloc.</p>
 
       <div class="services-grid">
 
         <div class="service-card">
           <div class="service-icon">⚙️</div>
-          <h3>Mecànica General</h3>
-          <p>Reparació i manteniment de motor, caixa de canvis, embrague, distribució i tots els components mecànics del vehicle.</p>
+          <h3 data-i18n="svc_1">Mecànica General</h3>
+          <p data-i18n="svc_1_desc">Manteniment i reparació de tot tipus de vehicles.</p>
         </div>
 
         <div class="service-card">
           <div class="service-icon">💻</div>
-          <h3>Diagnosi Electrònica</h3>
-          <p>Lectura de codis d'error amb equipament d'última generació. Detectem qualsevol avaria electrònica ràpidament i amb precisió.</p>
+          <h3 data-i18n="svc_2">Diagnosi Electrònica</h3>
+          <p data-i18n="svc_2_desc">Equip de diagnosi d'última generació.</p>
         </div>
 
         <div class="service-card">
           <div class="service-icon">🛑</div>
-          <h3>Frens i Suspensió</h3>
-          <p>Revisió i substitució de pastilles, discs, amortidors i tot el sistema de frenada i suspensió per a la teva seguretat.</p>
+          <h3 data-i18n="svc_3">Frens i Suspensió</h3>
+          <p data-i18n="svc_3_desc">Revisió i substitució de frens, amortidors i direcció.</p>
         </div>
 
         <div class="service-card">
           <div class="service-icon">❄️</div>
-          <h3>Aire Condicionat</h3>
-          <p>Recàrrega de gas, revisió de fuites i reparació del sistema de climatització. Conducció còmoda durant tot l'any.</p>
+          <h3 data-i18n="svc_4">Aire Condicionat</h3>
+          <p data-i18n="svc_4_desc">Càrrega, revisió i reparació del circuit de climatització.</p>
         </div>
 
         <div class="service-card">
           <div class="service-icon">🔍</div>
-          <h3>Revisió Pre-ITV</h3>
-          <p>T'ajudem a preparar el teu vehicle per superar la ITV sense problemes. Revisem tots els punts de la inspecció tècnica.</p>
+          <h3 data-i18n="svc_5">Revisió Pre-ITV</h3>
+          <p data-i18n="svc_5_desc">T'assessorem i posem el cotxe a punt per passar la ITV.</p>
         </div>
 
         <div class="service-card">
           <div class="service-icon">📋</div>
-          <h3>Acompanyament ITV</h3>
-          <p>Servei complet d'acompanyament i gestió per a la inspecció tècnica del vehicle. Sense preocupacions per a tu.</p>
+          <h3 data-i18n="svc_6">Acompanyament ITV</h3>
+          <p data-i18n="svc_6_desc">T'acompanyem a la ITV i gestionem tot el tràmit.</p>
         </div>
 
         <div class="service-card">
           <div class="service-icon">🛢️</div>
-          <h3>Canvi d'Oli</h3>
-          <p>Canvi d'oli motor i filtre amb olis homologats per a cada vehicle. Manteniment essencial per al bon funcionament del motor.</p>
+          <h3 data-i18n="svc_7">Canvi d'Oli</h3>
+          <p data-i18n="svc_7_desc">Canvi d'oli i filtres amb materials de primera qualitat.</p>
         </div>
 
         <div class="service-card">
           <div class="service-icon">⚡</div>
-          <h3>Electricitat del Vehicle</h3>
-          <p>Reparació de circuits elèctrics, bateries, alternadors, motor d'arrencada i tota la instal·lació elèctrica del cotxe.</p>
+          <h3 data-i18n="svc_8">Electricitat del Vehicle</h3>
+          <p data-i18n="svc_8_desc">Reparació de sistemes elèctrics i electrònics.</p>
         </div>
 
       </div>
@@ -194,8 +200,8 @@
   <!-- ===== PROCESO ===== -->
   <section class="section proceso" id="proceso">
     <div class="container">
-      <p class="section-eyebrow center">Com Treballem</p>
-      <h2 class="section-title center">Simple, Ràpid i Transparent</h2>
+      <p class="section-eyebrow center" data-i18n="process_label">Com Ho Fem</p>
+      <h2 class="section-title center" data-i18n="process_title">El Nostre Procés</h2>
       <p class="section-desc center">Tres passos per posar el teu vehicle a punt.</p>
 
       <div class="proceso-steps">
@@ -203,8 +209,8 @@
         <div class="step">
           <div class="step-num">01</div>
           <div class="step-icon">📞</div>
-          <h3>Truca'ns o Vine</h3>
-          <p>Contacta'ns per telèfon o passa pel taller. T'atenem personalment i acordem la millor solució per al teu vehicle.</p>
+          <h3 data-i18n="step_1">Truca'ns</h3>
+          <p data-i18n="step_1_desc">Explica'ns el problema i concertem una visita.</p>
         </div>
 
         <div class="step-connector">——</div>
@@ -212,8 +218,8 @@
         <div class="step">
           <div class="step-num">02</div>
           <div class="step-icon">🚗</div>
-          <h3>Portes el Cotxe</h3>
-          <p>Porta'ns el vehicle al taller. Fem un diagnòstic exhaustiu i t'informem de l'estat real del cotxe sense embuts.</p>
+          <h3 data-i18n="step_2">Portes el Cotxe</h3>
+          <p data-i18n="step_2_desc">Fem una revisió i diagnosi gratuïta.</p>
         </div>
 
         <div class="step-connector">——</div>
@@ -221,8 +227,8 @@
         <div class="step">
           <div class="step-num">03</div>
           <div class="step-icon">✅</div>
-          <h3>Recollida i Pressupost</h3>
-          <p>Aprovem junts el pressupost, fem la reparació i et lliurem el vehicle a punt. Sense sorpreses, sense costos ocults.</p>
+          <h3 data-i18n="step_3">Recollida i Pressupost</h3>
+          <p data-i18n="step_3_desc">T'expliquem la feina i el pressupost sense compromís.</p>
         </div>
 
       </div>
@@ -232,33 +238,33 @@
   <!-- ===== PER QUÈ FERNANDO ===== -->
   <section class="section porque dark-section" id="porque">
     <div class="container">
-      <p class="section-eyebrow center">Per Què Triar-nos</p>
-      <h2 class="section-title center">El Taller que Mereix la Teva Confiança</h2>
+      <p class="section-eyebrow center" data-i18n="why_label">Per Què Nosaltres</p>
+      <h2 class="section-title center" data-i18n="why_title">Per Què Taller Fernando</h2>
 
       <div class="reasons-grid">
 
         <div class="reason-card">
           <div class="reason-icon">🏆</div>
-          <h3>Experiència des de 2009</h3>
-          <p>Més de 15 anys resolent avaries i fent el manteniment de vehicles a Granollers. L'experiència marca la diferència.</p>
+          <h3 data-i18n="why_1">Experiència des de 2009</h3>
+          <p data-i18n="why_1_desc">Més de 15 anys servint la comunitat de Granollers.</p>
         </div>
 
         <div class="reason-card">
           <div class="reason-icon">💰</div>
-          <h3>Pressupost Sense Compromís</h3>
-          <p>T'informem del cost real abans de fer cap feina. Treballem amb total transparència perquè puguis decidir amb coneixement.</p>
+          <h3 data-i18n="why_2">Pressupost sense Compromís</h3>
+          <p data-i18n="why_2_desc">Revisem i pressupostem sense que hagis de pagar res.</p>
         </div>
 
         <div class="reason-card">
           <div class="reason-icon">🔬</div>
-          <h3>Diagnòstic Digital</h3>
-          <p>Fem servir les eines de diagnosi més modernes per detectar qualsevol problema amb precisió i rapidesa.</p>
+          <h3 data-i18n="why_3">Diagnosi Digital</h3>
+          <p data-i18n="why_3_desc">Tecnologia moderna per trobar qualsevol avaria.</p>
         </div>
 
         <div class="reason-card">
           <div class="reason-icon">❤️</div>
-          <h3>Tracte Proper i Honest</h3>
-          <p>No som una cadena anònima. Som el teu taller del barri, on et coneixem pel nom i tractem el teu cotxe com el nostre.</p>
+          <h3 data-i18n="why_4">Tracte Proper</h3>
+          <p data-i18n="why_4_desc">Som del barri i ho tractem tot amb confiança i honestedat.</p>
         </div>
 
       </div>
@@ -268,20 +274,20 @@
   <!-- ===== CONTACTO ===== -->
   <section class="section contacto" id="contacto">
     <div class="container">
-      <p class="section-eyebrow center">On Som</p>
-      <h2 class="section-title center">Horari i Contacte</h2>
+      <p class="section-eyebrow center" data-i18n="contact_label">On Som</p>
+      <h2 class="section-title center" data-i18n="contact_title">Horari i Contacte</h2>
 
       <div class="contacto-grid">
 
         <div class="contact-info">
 
           <div class="contact-block">
-            <h3>📍 Adreça</h3>
+            <h3>📍 <span data-i18n="address_label">Adreça</span></h3>
             <p>Carrer dels Pins, 15<br />08402 Granollers, Barcelona</p>
           </div>
 
           <div class="contact-block">
-            <h3>📞 Telèfon</h3>
+            <h3>📞 <span data-i18n="phone_label">Telèfon</span></h3>
             <p><a href="tel:938702585" class="phone-link">938 702 585</a></p>
           </div>
 
@@ -332,7 +338,7 @@
 
         <div class="footer-brand">
           <div class="footer-logo">🔧 Taller <strong>Fernando</strong></div>
-          <p>El taller mecànic de confiança a Granollers des de 2009. Qualitat, honestedat i experiència al teu servei.</p>
+          <p data-i18n="footer_desc">El teu taller de confiança a Granollers des de 2009.</p>
           <a href="tel:938702585" class="footer-phone">938 702 585</a>
         </div>
 
@@ -358,7 +364,7 @@
       </div>
 
       <div class="footer-bottom">
-        <p>&copy; 2025 Taller Mecànic Fernando · Granollers · Tots els drets reservats</p>
+        <p>&copy; 2025 Taller Mecànic Fernando · Granollers · <span data-i18n="footer_rights">Tots els drets reservats.</span></p>
       </div>
     </div>
   </footer>
