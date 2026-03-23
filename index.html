@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Taller Mecànic Fernando – El teu taller de confiança a Granollers des de 2009. Mecànica general, diagnosis electrònica, ITV, frenos, aire acondicionado i molt més." />
+  <meta name="keywords" content="taller mecànic Granollers, mecànica general, ITV, frenos, aire acondicionado, diagnosis electrònica, taller Fernando" />
+  <meta property="og:title" content="Taller Mecànic Fernando | Granollers" />
+  <meta property="og:description" content="El teu taller de confiança a Granollers des de 2009. Pressupost sense compromís." />
+  <meta property="og:type" content="website" />
+  <title>Taller Mecànic Fernando | Granollers</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;600;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a class="nav-logo" href="#hero">
+        <span class="logo-icon">🔧</span>
+        <span>Taller <strong>Fernando</strong></span>
+      </a>
+
+      <!-- Desktop Links -->
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#nosotros">Nosaltres</a></li>
+        <li><a href="#servicios">Serveis</a></li>
+        <li><a href="#proceso">Com Treballem</a></li>
+        <li><a href="#contacto">Contacte</a></li>
+        <li><a href="tel:938702585" class="nav-cta">938 702 585</a></li>
+      </ul>
+
+      <!-- Burger -->
+      <button class="burger" id="burger" aria-label="Obrir menú" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Overlay -->
+  <div class="nav-overlay" id="navOverlay"></div>
+
+  <!-- Mobile Panel -->
+  <div class="nav-panel" id="navPanel" aria-hidden="true">
+    <button class="panel-close" id="panelClose" aria-label="Tancar menú">✕</button>
+    <ul>
+      <li><a href="#nosotros" class="panel-link">Nosaltres</a></li>
+      <li><a href="#servicios" class="panel-link">Serveis</a></li>
+      <li><a href="#proceso" class="panel-link">Com Treballem</a></li>
+      <li><a href="#contacto" class="panel-link">Contacte</a></li>
+      <li><a href="tel:938702585" class="panel-link panel-phone">📞 938 702 585</a></li>
+    </ul>
+  </div>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-content">
+      <p class="hero-eyebrow">Granollers · Des de 2009</p>
+      <h1 class="hero-title">El Teu Taller de<br /><span class="accent">Confiança</span></h1>
+      <p class="hero-subtitle">Mecànica general, diagnosis electrònica, ITV i molt més.<br />Pressupost sense compromís. Tracte proper i honest.</p>
+      <div class="hero-actions">
+        <a href="#contacto" class="btn btn-primary">Demanar Cita</a>
+        <a href="tel:938702585" class="btn btn-outline">
+          <span class="phone-icon">📞</span> 938 702 585
+        </a>
+      </div>
+      <div class="hero-badges">
+        <div class="badge">✔ Diagnòstic Digital</div>
+        <div class="badge">✔ +15 Anys d'Experiència</div>
+        <div class="badge">✔ Pressupost Gratis</div>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <span>▼</span>
+    </div>
+  </section>
+
+  <!-- ===== NOSOTROS ===== -->
+  <section class="section nosotros" id="nosotros">
+    <div class="container">
+      <div class="nosotros-grid">
+        <div class="nosotros-text">
+          <p class="section-eyebrow">Qui Som</p>
+          <h2 class="section-title">El Taller que Cuida el Teu Vehicle</h2>
+          <p class="lead">Des de <strong>2009</strong>, el Taller Mecànic Fernando és el referent de confiança per als conductors de Granollers i el Vallès Oriental.</p>
+          <p>Amb anys d'experiència al sector de l'automoció, oferim un servei honest, transparent i de qualitat. Cada vehicle que entra al nostre taller és tractat amb la mateixa cura que si fos el nostre propi.</p>
+          <p>Estem ubicats al cor de <strong>Granollers</strong>, a prop de tothom. Treballem amb totes les marques i models, des de turismes fins a furgonetes, amb la tecnologia més moderna per oferir el millor diagnòstic.</p>
+          <div class="stats-row">
+            <div class="stat">
+              <span class="stat-num">2009</span>
+              <span class="stat-label">Any de Fundació</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num">+15</span>
+              <span class="stat-label">Anys d'Experiència</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num">100%</span>
+              <span class="stat-label">Compromís amb el Client</span>
+            </div>
+          </div>
+        </div>
+        <div class="nosotros-visual">
+          <div class="visual-card">
+            <div class="visual-icon">🏭</div>
+            <h3>Taller Equipat</h3>
+            <p>Maquinària moderna i eines professionals per a qualsevol reparació.</p>
+          </div>
+          <div class="visual-card accent-card">
+            <div class="visual-icon">👨‍🔧</div>
+            <h3>Equip Expert</h3>
+            <p>Mecànics qualificats amb formació contínua en les últimes tecnologies.</p>
+          </div>
+          <div class="visual-card">
+            <div class="visual-icon">🤝</div>
+            <h3>Tracte Honest</h3>
+            <p>Pressupost clar i transparent, sense sorpreses ni costos ocults.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SERVICIOS ===== -->
+  <section class="section servicios dark-section" id="servicios">
+    <div class="container">
+      <p class="section-eyebrow center">El Que Fem</p>
+      <h2 class="section-title center">Serveis Professionals</h2>
+      <p class="section-desc center">Tot el que necessita el teu vehicle, en un sol lloc.</p>
+
+      <div class="services-grid">
+
+        <div class="service-card">
+          <div class="service-icon">⚙️</div>
+          <h3>Mecànica General</h3>
+          <p>Reparació i manteniment de motor, caixa de canvis, embrague, distribució i tots els components mecànics del vehicle.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon">💻</div>
+          <h3>Diagnosi Electrònica</h3>
+          <p>Lectura de codis d'error amb equipament d'última generació. Detectem qualsevol avaria electrònica ràpidament i amb precisió.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon">🛑</div>
+          <h3>Frens i Suspensió</h3>
+          <p>Revisió i substitució de pastilles, discs, amortidors i tot el sistema de frenada i suspensió per a la teva seguretat.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon">❄️</div>
+          <h3>Aire Condicionat</h3>
+          <p>Recàrrega de gas, revisió de fuites i reparació del sistema de climatització. Conducció còmoda durant tot l'any.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon">🔍</div>
+          <h3>Revisió Pre-ITV</h3>
+          <p>T'ajudem a preparar el teu vehicle per superar la ITV sense problemes. Revisem tots els punts de la inspecció tècnica.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon">📋</div>
+          <h3>Acompanyament ITV</h3>
+          <p>Servei complet d'acompanyament i gestió per a la inspecció tècnica del vehicle. Sense preocupacions per a tu.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon">🛢️</div>
+          <h3>Canvi d'Oli</h3>
+          <p>Canvi d'oli motor i filtre amb olis homologats per a cada vehicle. Manteniment essencial per al bon funcionament del motor.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon">⚡</div>
+          <h3>Electricitat del Vehicle</h3>
+          <p>Reparació de circuits elèctrics, bateries, alternadors, motor d'arrencada i tota la instal·lació elèctrica del cotxe.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROCESO ===== -->
+  <section class="section proceso" id="proceso">
+    <div class="container">
+      <p class="section-eyebrow center">Com Treballem</p>
+      <h2 class="section-title center">Simple, Ràpid i Transparent</h2>
+      <p class="section-desc center">Tres passos per posar el teu vehicle a punt.</p>
+
+      <div class="proceso-steps">
+
+        <div class="step">
+          <div class="step-num">01</div>
+          <div class="step-icon">📞</div>
+          <h3>Truca'ns o Vine</h3>
+          <p>Contacta'ns per telèfon o passa pel taller. T'atenem personalment i acordem la millor solució per al teu vehicle.</p>
+        </div>
+
+        <div class="step-connector">——</div>
+
+        <div class="step">
+          <div class="step-num">02</div>
+          <div class="step-icon">🚗</div>
+          <h3>Portes el Cotxe</h3>
+          <p>Porta'ns el vehicle al taller. Fem un diagnòstic exhaustiu i t'informem de l'estat real del cotxe sense embuts.</p>
+        </div>
+
+        <div class="step-connector">——</div>
+
+        <div class="step">
+          <div class="step-num">03</div>
+          <div class="step-icon">✅</div>
+          <h3>Recollida i Pressupost</h3>
+          <p>Aprovem junts el pressupost, fem la reparació i et lliurem el vehicle a punt. Sense sorpreses, sense costos ocults.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PER QUÈ FERNANDO ===== -->
+  <section class="section porque dark-section" id="porque">
+    <div class="container">
+      <p class="section-eyebrow center">Per Què Triar-nos</p>
+      <h2 class="section-title center">El Taller que Mereix la Teva Confiança</h2>
+
+      <div class="reasons-grid">
+
+        <div class="reason-card">
+          <div class="reason-icon">🏆</div>
+          <h3>Experiència des de 2009</h3>
+          <p>Més de 15 anys resolent avaries i fent el manteniment de vehicles a Granollers. L'experiència marca la diferència.</p>
+        </div>
+
+        <div class="reason-card">
+          <div class="reason-icon">💰</div>
+          <h3>Pressupost Sense Compromís</h3>
+          <p>T'informem del cost real abans de fer cap feina. Treballem amb total transparència perquè puguis decidir amb coneixement.</p>
+        </div>
+
+        <div class="reason-card">
+          <div class="reason-icon">🔬</div>
+          <h3>Diagnòstic Digital</h3>
+          <p>Fem servir les eines de diagnosi més modernes per detectar qualsevol problema amb precisió i rapidesa.</p>
+        </div>
+
+        <div class="reason-card">
+          <div class="reason-icon">❤️</div>
+          <h3>Tracte Proper i Honest</h3>
+          <p>No som una cadena anònima. Som el teu taller del barri, on et coneixem pel nom i tractem el teu cotxe com el nostre.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACTO ===== -->
+  <section class="section contacto" id="contacto">
+    <div class="container">
+      <p class="section-eyebrow center">On Som</p>
+      <h2 class="section-title center">Horari i Contacte</h2>
+
+      <div class="contacto-grid">
+
+        <div class="contact-info">
+
+          <div class="contact-block">
+            <h3>📍 Adreça</h3>
+            <p>Carrer dels Pins, 15<br />08402 Granollers, Barcelona</p>
+          </div>
+
+          <div class="contact-block">
+            <h3>📞 Telèfon</h3>
+            <p><a href="tel:938702585" class="phone-link">938 702 585</a></p>
+          </div>
+
+          <div class="contact-block">
+            <h3>🕐 Horari</h3>
+            <table class="hours-table">
+              <tr>
+                <td>Dilluns – Divendres</td>
+                <td><strong>8:00 – 13:30 / 15:00 – 18:30</strong></td>
+              </tr>
+              <tr>
+                <td>Dissabte</td>
+                <td><strong>9:00 – 13:00</strong></td>
+              </tr>
+              <tr>
+                <td>Diumenge</td>
+                <td class="closed">Tancat</td>
+              </tr>
+            </table>
+          </div>
+
+          <a href="tel:938702585" class="btn btn-primary full-width">
+            Truca Ara — 938 702 585
+          </a>
+
+        </div>
+
+        <div class="contact-map">
+          <iframe
+            src="https://maps.google.com/maps?q=Taller+Mecanica+Fernando+Granollers&z=15&output=embed"
+            width="100%"
+            height="350"
+            style="border:0;"
+            allowfullscreen=""
+            loading="lazy"
+            title="Ubicació Taller Mecànic Fernando Granollers"
+          ></iframe>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+
+        <div class="footer-brand">
+          <div class="footer-logo">🔧 Taller <strong>Fernando</strong></div>
+          <p>El taller mecànic de confiança a Granollers des de 2009. Qualitat, honestedat i experiència al teu servei.</p>
+          <a href="tel:938702585" class="footer-phone">938 702 585</a>
+        </div>
+
+        <div class="footer-links">
+          <h4>Serveis</h4>
+          <ul>
+            <li><a href="#servicios">Mecànica General</a></li>
+            <li><a href="#servicios">Diagnosi Electrònica</a></li>
+            <li><a href="#servicios">Frens i Suspensió</a></li>
+            <li><a href="#servicios">Aire Condicionat</a></li>
+            <li><a href="#servicios">ITV</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-contact">
+          <h4>Contacte</h4>
+          <p>Carrer dels Pins, 15<br />08402 Granollers, Barcelona</p>
+          <p><a href="tel:938702585">938 702 585</a></p>
+          <p>Dl-Dv: 8:00–13:30 / 15:00–18:30</p>
+          <p>Ds: 9:00–13:00</p>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2025 Taller Mecànic Fernando · Granollers · Tots els drets reservats</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
